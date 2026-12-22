@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below and the original data sources listed in README.md."
+title: "HiDeD: Detecting Hidden Dependence Drift in Multivariate Data Streams (code and results)"
+type: software
+license: BSD-3-Clause
+authors:
+  - family-names: Dadzie
+    given-names: Benjamin Mensah
+    orcid: "https://orcid.org/0000-0002-1323-5891"
+    affiliation: "Institute of Computer Science, University of Silesia in Katowice"
+  - family-names: Porwik
+    given-names: Piotr
+    orcid: "https://orcid.org/0000-0001-8989-9478"
+    affiliation: "Institute of Computer Science, University of Silesia in Katowice"

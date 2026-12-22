@@ -1,0 +1,7 @@
+# Versions on which the full benchmark kit was run (Python 3.8, Windows laptop).
+# verify_all.py also passes with Python 3.13 and current versions (numpy 2.5, scipy 1.18, pandas 3.0, matplotlib 3.11).
+numpy==1.24.4
+scipy==1.10.1
+pandas==2.0.3
+matplotlib==3.7.5
+scikit-learn==1.1.3
