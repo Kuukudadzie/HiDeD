@@ -1,0 +1,47 @@
+\begin{tabular}{@{}llccccccccccc@{}}
+\toprule
+Part & Case & \rotatebox{70}{KS-max} & \rotatebox{70}{MMD} & \rotatebox{70}{Energy} & \rotatebox{70}{HRDD} & \rotatebox{70}{Pair-Energy} & \rotatebox{70}{Pearson-max} & \rotatebox{70}{Spearman-max} & \rotatebox{70}{LHRD} & \rotatebox{70}{$\xi$-only} & \rotatebox{70}{LHRD-Dep without $H$} & \rotatebox{70}{LHRD-Dep} \\
+\midrule
+A & marginal-one & 0.96 & 0.83 & 0.83 & 0.35 & 0.99 & 0.01 & 0.01 & \textbf{1.00} & 0.01 & \textbf{1.00} & \textbf{1.00} \\
+A & marginal-shared & 0.99 & 0.99 & \textbf{1.00} & 0.73 & \textbf{1.00} & 0.01 & 0.01 & \textbf{1.00} & 0.01 & \textbf{1.00} & \textbf{1.00} \\
+A & scale-one & 0.06 & 0.06 & 0.04 & 0.01 & 0.56 & 0.02 & 0.02 & \textbf{0.81} & 0.02 & 0.74 & 0.74 \\
+A & drop-one & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & \textbf{0.86} & 0.83 & 0.46 & 0.10 & 0.73 & 0.73 \\
+A & reverse-one & 0.01 & 0.02 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & 0.85 & 0.04 & \textbf{1.00} & \textbf{1.00} \\
+A & drop-two-disjoint & 0.01 & 0.02 & 0.01 & 0.01 & 0.01 & \textbf{0.97} & 0.95 & 0.69 & 0.14 & 0.89 & 0.88 \\
+A & drop-two-overlap & 0.01 & 0.01 & 0.01 & 0.02 & 0.01 & \textbf{0.95} & 0.92 & 0.66 & 0.15 & 0.86 & 0.85 \\
+A & new-monitored & 0.00 & 0.01 & 0.01 & 0.01 & 0.01 & \textbf{0.79} & 0.73 & 0.40 & 0.16 & 0.70 & 0.69 \\
+A & new-unmonitored & 0.01 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.16 & \textbf{0.68} & 0.65 \\
+A & nonlinear-monitored & 0.01 & 0.01 & 0.00 & 0.01 & 0.01 & 0.02 & 0.01 & 0.47 & 0.05 & 0.36 & \textbf{0.52} \\
+A & nonlinear-unmonitored & 0.01 & 0.01 & 0.02 & 0.01 & 0.02 & 0.01 & 0.01 & 0.03 & 0.05 & 0.04 & \textbf{0.28} \\
+A & nl-u-monitored & 0.01 & 0.01 & 0.01 & 0.00 & 0.01 & 0.01 & 0.01 & 0.02 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-cos2-monitored & 0.02 & 0.00 & 0.00 & 0.01 & 0.01 & 0.00 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-cos3-monitored & 0.02 & 0.01 & 0.01 & 0.01 & 0.02 & 0.01 & 0.01 & 0.00 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-u-unmonitored & 0.01 & 0.02 & 0.02 & 0.01 & 0.00 & 0.02 & 0.02 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-cos2-unmonitored & 0.01 & 0.00 & 0.00 & 0.00 & 0.02 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-cos3-unmonitored & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-x-monitored-c0.8 & 0.01 & 0.02 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & 0.03 & 0.02 & 0.02 & 0.02 \\
+A & nl-u-monitored-c0.8 & 0.01 & 0.00 & 0.00 & 0.01 & 0.01 & 0.01 & 0.00 & 0.00 & \textbf{0.89} & 0.75 & 0.76 \\
+A & nl-cos2-monitored-c0.8 & 0.00 & 0.01 & 0.01 & 0.02 & 0.00 & 0.00 & 0.01 & 0.01 & \textbf{0.83} & 0.68 & 0.68 \\
+A & nl-x-monitored-c0.6 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 \\
+A & nl-u-monitored-c0.6 & 0.01 & 0.03 & 0.03 & 0.01 & 0.00 & 0.01 & 0.01 & 0.01 & \textbf{0.11} & 0.05 & 0.06 \\
+A & nl-cos2-monitored-c0.6 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.09 & 0.04 & 0.04 \\
+A & nl-sin1-monitored & 0.01 & 0.01 & 0.02 & 0.01 & 0.02 & 0.56 & 0.96 & 0.80 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & nl-sin1-unmonitored & 0.01 & 0.02 & 0.02 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+A & shape-mixture & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.06 & 0.01 & 0.04 & 0.04 \\
+A & shape-clayton & 0.02 & 0.02 & 0.02 & 0.03 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 \\
+A & mixed & 0.97 & 0.84 & 0.84 & 0.36 & \textbf{1.00} & 0.85 & 0.79 & 0.97 & 0.08 & 0.99 & 0.99 \\
+A & mixed-scale & 0.07 & 0.07 & 0.04 & 0.02 & 0.53 & 0.86 & 0.79 & 0.86 & 0.10 & \textbf{0.91} & \textbf{0.91} \\
+A & mixed-incident & 0.97 & 0.82 & 0.82 & 0.37 & \textbf{1.00} & 0.83 & 0.77 & \textbf{1.00} & 0.09 & \textbf{1.00} & \textbf{1.00} \\
+A & mixed-two-shift & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & 0.70 & \textbf{1.00} & 0.86 & 0.79 & \textbf{1.00} & 0.09 & \textbf{1.00} & \textbf{1.00} \\
+A & mixed-nonlinear & 0.97 & 0.82 & 0.83 & 0.35 & \textbf{1.00} & 0.02 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & u-weaken & 0.01 & 0.01 & 0.01 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & u-vanish & 0.01 & 0.01 & 0.01 & 0.02 & 0.01 & 0.01 & 0.01 & 0.08 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & cos2-weaken & 0.01 & 0.01 & 0.01 & 0.01 & 0.00 & 0.01 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & cos2-vanish & 0.01 & 0.02 & 0.01 & 0.02 & 0.02 & 0.00 & 0.01 & 0.01 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & u-to-x & 0.01 & 0.01 & 0.01 & 0.03 & 0.02 & 0.03 & 0.02 & 0.03 & \textbf{1.00} & \textbf{1.00} & \textbf{1.00} \\
+B & u-to-cos2 & 0.01 & 0.02 & 0.02 & 0.02 & 0.01 & 0.01 & 0.01 & 0.06 & 0.00 & 0.04 & \textbf{0.54} \\
+B & cos2-to-u & 0.01 & 0.02 & 0.02 & 0.01 & 0.01 & 0.01 & 0.01 & 0.01 & 0.02 & \textbf{0.15} & \textbf{0.15} \\
+B & u-to-invu & -- & -- & -- & -- & -- & -- & -- & 0.23 & 0.02 & 0.19 & \textbf{1.00} \\
+B & cos2-to-invcos2 & -- & -- & -- & -- & -- & -- & -- & 0.01 & 0.01 & 0.01 & 0.01 \\
+\bottomrule
+\end{tabular}
